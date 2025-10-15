@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "7277EF1B-8516-4314-AE48-33DB89A64524"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "618089DB-7F09-4174-B2FA-1D67209A8A28"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "CasoPractico/Product/Infraestructure/GetListProductsInfraestructureImp.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "17"
+            endingLineNumber = "17"
+            landmarkName = "getProductList()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "618089DB-7F09-4174-B2FA-1D67209A8A28 - ea876e50c559820b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for CasoPractico.GetListProductsInfraestructureImp.getProductList() async -&gt; Swift.Result&lt;CasoPractico.ProductModelDTO, CasoPractico.GetCartProductsError&gt;"
+                  moduleName = "CasoPractico.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/jessicaveraperez/Desktop/ListProduct/CasoPractico/Product/Infraestructure/GetListProductsInfraestructureImp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "17"
+                  endingLineNumber = "17">
+               </Location>
+               <Location
+                  uuid = "618089DB-7F09-4174-B2FA-1D67209A8A28 - f0ea55fac36789de"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for CasoPractico.GetListProductsInfraestructureImp.getProductList() async -&gt; Swift.Result&lt;CasoPractico.ProductModelDTO, CasoPractico.GetCartProductsError&gt;"
+                  moduleName = "CasoPractico.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/jessicaveraperez/Desktop/ListProduct/CasoPractico/Product/Infraestructure/GetListProductsInfraestructureImp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "17"
+                  endingLineNumber = "17">
+               </Location>
+               <Location
+                  uuid = "618089DB-7F09-4174-B2FA-1D67209A8A28 - 68c36e8abd93a408"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for CasoPractico.GetListProductsInfraestructureImp.getProductList() async -&gt; Swift.Result&lt;CasoPractico.ProductModelDTO, CasoPractico.GetCartProductsError&gt;"
+                  moduleName = "CasoPractico.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/jessicaveraperez/Desktop/ListProduct/CasoPractico/Product/Infraestructure/GetListProductsInfraestructureImp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "17"
+                  endingLineNumber = "17">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8197B205-7AF3-4729-AE29-6AD8261833FE"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "CasoPractico/Product/Data/Reposotory/GetListProductsMapper.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "14"
+            endingLineNumber = "14"
+            landmarkName = "mapper(products:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

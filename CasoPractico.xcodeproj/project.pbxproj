@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EEE8B59A2E96E01700160F1F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EEE8B5962E96E01700160F1F /* Assets.xcassets */; };
+		EEE8B59B2E96E01700160F1F /* CasoPracticoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5972E96E01700160F1F /* CasoPracticoApp.swift */; };
+		EEE8B59C2E96E01700160F1F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5982E96E01700160F1F /* ContentView.swift */; };
+		EEE8B59E2E96E04600160F1F /* ProductModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B59D2E96E04600160F1F /* ProductModel.swift */; };
+		EEE8B5A22E96E0D700160F1F /* ProductListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5A12E96E0D700160F1F /* ProductListView.swift */; };
+		EEE8B5A42E96E10800160F1F /* ProductCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5A32E96E10800160F1F /* ProductCard.swift */; };
+		EEE8B5A72E96E35B00160F1F /* GetListProductsFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5A62E96E35B00160F1F /* GetListProductsFactory.swift */; };
+		EEE8B5AC2E96E45D00160F1F /* GetListProductsInfraestructureImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5AB2E96E45D00160F1F /* GetListProductsInfraestructureImp.swift */; };
+		EEE8B5AE2E96E47B00160F1F /* GetListProductsDataSourceImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5AD2E96E47B00160F1F /* GetListProductsDataSourceImp.swift */; };
+		EEE8B5B32E96E4DB00160F1F /* GetListProductsReposotoryImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5B22E96E4DB00160F1F /* GetListProductsReposotoryImp.swift */; };
+		EEE8B5B62E96E50B00160F1F /* GetListProductsMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5B52E96E50B00160F1F /* GetListProductsMapper.swift */; };
+		EEE8B5B82E96E52300160F1F /* GetListProductsInfraestructure.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5B72E96E52300160F1F /* GetListProductsInfraestructure.swift */; };
+		EEE8B5BA2E96E52F00160F1F /* GetListProductsDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5B92E96E52F00160F1F /* GetListProductsDataSource.swift */; };
+		EEE8B5BD2E96E56D00160F1F /* ProductEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5BC2E96E56D00160F1F /* ProductEntity.swift */; };
+		EEE8B5C12E96E5D900160F1F /* GetListProductsUseCaseImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5C02E96E5D900160F1F /* GetListProductsUseCaseImp.swift */; };
+		EEE8B5C42E96E5FD00160F1F /* GetListProductsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5C32E96E5FD00160F1F /* GetListProductsRepository.swift */; };
+		EEE8B5C62E96E60800160F1F /* GetListProductsUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5C52E96E60800160F1F /* GetListProductsUseCase.swift */; };
+		EEE8B5C92E96E86C00160F1F /* ProductError.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5C82E96E86C00160F1F /* ProductError.swift */; };
+		EEE8B5CB2E96FC2800160F1F /* ProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE8B5CA2E96FC2800160F1F /* ProductViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		EEE8B5882E96DEDA00160F1F /* CasoPractico.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CasoPractico.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEE8B5962E96E01700160F1F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EEE8B5972E96E01700160F1F /* CasoPracticoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CasoPracticoApp.swift; sourceTree = "<group>"; };
+		EEE8B5982E96E01700160F1F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EEE8B59D2E96E04600160F1F /* ProductModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductModel.swift; sourceTree = "<group>"; };
+		EEE8B5A12E96E0D700160F1F /* ProductListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListView.swift; sourceTree = "<group>"; };
+		EEE8B5A32E96E10800160F1F /* ProductCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCard.swift; sourceTree = "<group>"; };
+		EEE8B5A62E96E35B00160F1F /* GetListProductsFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsFactory.swift; sourceTree = "<group>"; };
+		EEE8B5AB2E96E45D00160F1F /* GetListProductsInfraestructureImp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsInfraestructureImp.swift; sourceTree = "<group>"; };
+		EEE8B5AD2E96E47B00160F1F /* GetListProductsDataSourceImp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsDataSourceImp.swift; sourceTree = "<group>"; };
+		EEE8B5B22E96E4DB00160F1F /* GetListProductsReposotoryImp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsReposotoryImp.swift; sourceTree = "<group>"; };
+		EEE8B5B52E96E50B00160F1F /* GetListProductsMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsMapper.swift; sourceTree = "<group>"; };
+		EEE8B5B72E96E52300160F1F /* GetListProductsInfraestructure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsInfraestructure.swift; sourceTree = "<group>"; };
+		EEE8B5B92E96E52F00160F1F /* GetListProductsDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsDataSource.swift; sourceTree = "<group>"; };
+		EEE8B5BC2E96E56D00160F1F /* ProductEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductEntity.swift; sourceTree = "<group>"; };
+		EEE8B5C02E96E5D900160F1F /* GetListProductsUseCaseImp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsUseCaseImp.swift; sourceTree = "<group>"; };
+		EEE8B5C32E96E5FD00160F1F /* GetListProductsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsRepository.swift; sourceTree = "<group>"; };
+		EEE8B5C52E96E60800160F1F /* GetListProductsUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetListProductsUseCase.swift; sourceTree = "<group>"; };
+		EEE8B5C82E96E86C00160F1F /* ProductError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductError.swift; sourceTree = "<group>"; };
+		EEE8B5CA2E96FC2800160F1F /* ProductViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductViewModel.swift; sourceTree = "<group>"; };
+		EEE8B5CF2E98418700160F1F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EEE8B5852E96DEDA00160F1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EEE8B57F2E96DEDA00160F1F = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5992E96E01700160F1F /* CasoPractico */,
+				EEE8B5892E96DEDA00160F1F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EEE8B5892E96DEDA00160F1F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5882E96DEDA00160F1F /* CasoPractico.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EEE8B5992E96E01700160F1F /* CasoPractico */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5CF2E98418700160F1F /* Info.plist */,
+				EEE8B5962E96E01700160F1F /* Assets.xcassets */,
+				EEE8B5972E96E01700160F1F /* CasoPracticoApp.swift */,
+				EEE8B5A52E96E32C00160F1F /* Product */,
+			);
+			path = CasoPractico;
+			sourceTree = "<group>";
+		};
+		EEE8B59F2E96E04C00160F1F /* DTO */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B59D2E96E04600160F1F /* ProductModel.swift */,
+				EEE8B5C82E96E86C00160F1F /* ProductError.swift */,
+			);
+			path = DTO;
+			sourceTree = "<group>";
+		};
+		EEE8B5A02E96E0C900160F1F /* View */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5982E96E01700160F1F /* ContentView.swift */,
+				EEE8B5A12E96E0D700160F1F /* ProductListView.swift */,
+				EEE8B5A32E96E10800160F1F /* ProductCard.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		EEE8B5A52E96E32C00160F1F /* Product */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5A02E96E0C900160F1F /* View */,
+				EEE8B5CC2E96FC2D00160F1F /* ViewMobel */,
+				EEE8B5A82E96E36000160F1F /* Presenter */,
+				EEE8B5AF2E96E48000160F1F /* Infraestructure */,
+				EEE8B5B12E96E4B700160F1F /* Data */,
+				EEE8B5BE2E96E57100160F1F /* Domain */,
+			);
+			path = Product;
+			sourceTree = "<group>";
+		};
+		EEE8B5A82E96E36000160F1F /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5A62E96E35B00160F1F /* GetListProductsFactory.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		EEE8B5AF2E96E48000160F1F /* Infraestructure */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5AB2E96E45D00160F1F /* GetListProductsInfraestructureImp.swift */,
+			);
+			path = Infraestructure;
+			sourceTree = "<group>";
+		};
+		EEE8B5B02E96E49400160F1F /* DataSource */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5AD2E96E47B00160F1F /* GetListProductsDataSourceImp.swift */,
+			);
+			path = DataSource;
+			sourceTree = "<group>";
+		};
+		EEE8B5B12E96E4B700160F1F /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B59F2E96E04C00160F1F /* DTO */,
+				EEE8B5B02E96E49400160F1F /* DataSource */,
+				EEE8B5B42E96E4E700160F1F /* Reposotory */,
+				EEE8B5BB2E96E53D00160F1F /* Interfaces */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		EEE8B5B42E96E4E700160F1F /* Reposotory */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5B22E96E4DB00160F1F /* GetListProductsReposotoryImp.swift */,
+				EEE8B5B52E96E50B00160F1F /* GetListProductsMapper.swift */,
+			);
+			path = Reposotory;
+			sourceTree = "<group>";
+		};
+		EEE8B5BB2E96E53D00160F1F /* Interfaces */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5B72E96E52300160F1F /* GetListProductsInfraestructure.swift */,
+				EEE8B5B92E96E52F00160F1F /* GetListProductsDataSource.swift */,
+			);
+			path = Interfaces;
+			sourceTree = "<group>";
+		};
+		EEE8B5BE2E96E57100160F1F /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5C22E96E5DF00160F1F /* UseCase */,
+				EEE8B5BF2E96E57F00160F1F /* Entity */,
+				EEE8B5C72E96E60E00160F1F /* Interfaces */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		EEE8B5BF2E96E57F00160F1F /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5BC2E96E56D00160F1F /* ProductEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		EEE8B5C22E96E5DF00160F1F /* UseCase */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5C02E96E5D900160F1F /* GetListProductsUseCaseImp.swift */,
+			);
+			path = UseCase;
+			sourceTree = "<group>";
+		};
+		EEE8B5C72E96E60E00160F1F /* Interfaces */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5C32E96E5FD00160F1F /* GetListProductsRepository.swift */,
+				EEE8B5C52E96E60800160F1F /* GetListProductsUseCase.swift */,
+			);
+			path = Interfaces;
+			sourceTree = "<group>";
+		};
+		EEE8B5CC2E96FC2D00160F1F /* ViewMobel */ = {
+			isa = PBXGroup;
+			children = (
+				EEE8B5CA2E96FC2800160F1F /* ProductViewModel.swift */,
+			);
+			path = ViewMobel;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EEE8B5872E96DEDA00160F1F /* CasoPractico */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EEE8B5932E96DEDC00160F1F /* Build configuration list for PBXNativeTarget "CasoPractico" */;
+			buildPhases = (
+				EEE8B5842E96DEDA00160F1F /* Sources */,
+				EEE8B5852E96DEDA00160F1F /* Frameworks */,
+				EEE8B5862E96DEDA00160F1F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CasoPractico;
+			packageProductDependencies = (
+			);
+			productName = CasoPractico;
+			productReference = EEE8B5882E96DEDA00160F1F /* CasoPractico.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EEE8B5802E96DEDA00160F1F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					EEE8B5872E96DEDA00160F1F = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = EEE8B5832E96DEDA00160F1F /* Build configuration list for PBXProject "CasoPractico" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EEE8B57F2E96DEDA00160F1F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EEE8B5892E96DEDA00160F1F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EEE8B5872E96DEDA00160F1F /* CasoPractico */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EEE8B5862E96DEDA00160F1F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEE8B59A2E96E01700160F1F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EEE8B5842E96DEDA00160F1F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEE8B5C62E96E60800160F1F /* GetListProductsUseCase.swift in Sources */,
+				EEE8B5B32E96E4DB00160F1F /* GetListProductsReposotoryImp.swift in Sources */,
+				EEE8B5A22E96E0D700160F1F /* ProductListView.swift in Sources */,
+				EEE8B5A72E96E35B00160F1F /* GetListProductsFactory.swift in Sources */,
+				EEE8B5B62E96E50B00160F1F /* GetListProductsMapper.swift in Sources */,
+				EEE8B5B82E96E52300160F1F /* GetListProductsInfraestructure.swift in Sources */,
+				EEE8B5AC2E96E45D00160F1F /* GetListProductsInfraestructureImp.swift in Sources */,
+				EEE8B5BD2E96E56D00160F1F /* ProductEntity.swift in Sources */,
+				EEE8B5C12E96E5D900160F1F /* GetListProductsUseCaseImp.swift in Sources */,
+				EEE8B59B2E96E01700160F1F /* CasoPracticoApp.swift in Sources */,
+				EEE8B5C42E96E5FD00160F1F /* GetListProductsRepository.swift in Sources */,
+				EEE8B59E2E96E04600160F1F /* ProductModel.swift in Sources */,
+				EEE8B5C92E96E86C00160F1F /* ProductError.swift in Sources */,
+				EEE8B5A42E96E10800160F1F /* ProductCard.swift in Sources */,
+				EEE8B5CB2E96FC2800160F1F /* ProductViewModel.swift in Sources */,
+				EEE8B5BA2E96E52F00160F1F /* GetListProductsDataSource.swift in Sources */,
+				EEE8B5AE2E96E47B00160F1F /* GetListProductsDataSourceImp.swift in Sources */,
+				EEE8B59C2E96E01700160F1F /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EEE8B5912E96DEDC00160F1F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = J3373F4PL8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EEE8B5922E96DEDC00160F1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = J3373F4PL8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(PROJECT_DIR)/CasoPractico/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EEE8B5942E96DEDC00160F1F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3373F4PL8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CasoPractico/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jessvera.CasoPractico;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EEE8B5952E96DEDC00160F1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3373F4PL8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(PROJECT_DIR)/CasoPracticoInfo.plist\n";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jessvera.CasoPractico;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EEE8B5832E96DEDA00160F1F /* Build configuration list for PBXProject "CasoPractico" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEE8B5912E96DEDC00160F1F /* Debug */,
+				EEE8B5922E96DEDC00160F1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EEE8B5932E96DEDC00160F1F /* Build configuration list for PBXNativeTarget "CasoPractico" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEE8B5942E96DEDC00160F1F /* Debug */,
+				EEE8B5952E96DEDC00160F1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EEE8B5802E96DEDA00160F1F /* Project object */;
+}
